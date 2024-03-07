@@ -4,6 +4,8 @@ The Blueprint v0 has the following components.
 
 Security improvements
 
+![image](https://github.com/LAB-LAPSI-UFCG/openran-br-blueprint-seguranca/assets/162452677/0f74153e-3909-47e8-9857-0ff790f15f24)
+
 - Remote Access by SSH
 - Good practices for secure Xapps development
 - Fixes and improvements to Kubernetes security settings
@@ -15,9 +17,6 @@ Security Softwares
 
 ## Requirements
 The OpenRAN@Brasil Blueprint v0 S virtual machine requires:
-
-![image](https://github.com/LAB-LAPSI-UFCG/openran-br-blueprint-seguranca/assets/162452677/0f74153e-3909-47e8-9857-0ff790f15f24)
-
 
 - RAM: 6 GB (recommended)
 - CPU: 2 vCPU (minimum)
