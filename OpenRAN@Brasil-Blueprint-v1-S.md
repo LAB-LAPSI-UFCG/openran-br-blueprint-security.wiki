@@ -20,6 +20,7 @@ Security improvements
 
 Security Softwares
 
+- Metasploit v6.3.36 
 - kube-bench v0.6.2
 - Nessus v10.7.2
 
