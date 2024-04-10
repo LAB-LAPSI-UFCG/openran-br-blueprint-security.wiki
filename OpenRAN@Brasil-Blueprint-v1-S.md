@@ -4,7 +4,7 @@ The Blueprint v1 has the following components.
 
 Security improvements
 
-![image](https://github.com/LAB-LAPSI-UFCG/openran-br-blueprint-seguranca/assets/162452677/0f74153e-3909-47e8-9857-0ff790f15f24)
+![image](https://www.tecmobile.com.br/wp-content/uploads/2022/02/ciberseguranca.jpg)
 
 - Remote Access by SSH
 - Good practices for secure Xapps development
