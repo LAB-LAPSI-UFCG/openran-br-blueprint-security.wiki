@@ -2,6 +2,14 @@ The Blueprint v1 has the following components.
 
 ![blueprint_v1](https://github.com/LAB-LAPSI-UFCG/openran-br-blueprint-security/assets/162452677/8cde908d-2a1e-4d7a-bacd-7b3bda745991)
 
+Features
+
+- OSC's Near-RT RIC platform running as a Kubernetes cluster
+- Local Docker Registry container for pushing Docker images
+- Local Helm Chart Repository (chartmuseum) container for pushing Helm charts
+- OSC's DMS_CLI tool for managing xApps
+- RAN simulator: a simulator for E2 nodes
+
 Security improvements
 
 ![image](https://www.tecmobile.com.br/wp-content/uploads/2022/02/ciberseguranca.jpg)
