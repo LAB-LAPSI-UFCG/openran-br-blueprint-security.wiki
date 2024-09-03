@@ -8,6 +8,7 @@ In the simulation performed with this security application, we have a scenario i
 
 The figure below illustrates how this simulation works
 
+![Imagem1](https://github.com/user-attachments/assets/d9211491-d620-4153-9b7f-de21b0a3cf2e)
 
 With these messages sent to all xApps, the administrator can be aware of the attack situation through the xApp logs. This way, he can take countermeasures, such as removing the malicious xApp.
 
